@@ -1,0 +1,5 @@
+VehicleMake
+VehicleModel
+VehicleManufactureYear
+No.ofChildren
+No.ofPets
